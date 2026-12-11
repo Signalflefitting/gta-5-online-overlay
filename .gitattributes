@@ -1,0 +1,7 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# 2g7f-ad4c
